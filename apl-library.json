@@ -1,0 +1,20 @@
+{
+  "name": "genpy",
+  "package": "genpy",
+  "version": "1.0.0",
+  "title": "مكتبة genpy — مكتبة genpy للغة APL للغة APL",
+  "description": "مكتبة genpy للغة APL. كلمات عربية للغة APL تلف حزمة genpy.",
+  "entry": "genpy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "genpy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "genpy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-genpy"
+}
